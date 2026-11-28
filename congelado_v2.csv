@@ -1,0 +1,129 @@
+posicion,categoria,ticker,invertir
+0,Tecnología,QQQ,0
+0,Tecnología,XLC,0
+0,Tecnología,SOXX,0
+0,Tecnología,XSD,0
+0,Tecnología,IGV,0
+0,Tecnología,SKYY,0
+0,Tecnología,CIBR,0
+0,Tecnología,FDN,0
+0,Tecnología,AIQ,0
+0,Tecnología,BOTZ,0
+0,Tecnología,ROBO,0
+0,Tecnología,EWT,0
+0,Tecnología,CWB,0
+1,EE.UU.,SPY,0
+1,EE.UU.,RSP,0
+1,EE.UU.,DIA,0
+1,EE.UU.,IWM,0
+1,EE.UU.,IJH,0
+1,EE.UU.,IWF,0
+1,EE.UU.,VTV,0
+1,EE.UU.,MTUM,0
+1,EE.UU.,XLF,0
+1,EE.UU.,KRE,0
+1,EE.UU.,KIE,0
+1,EE.UU.,IAI,0
+1,EE.UU.,XLY,0
+1,EE.UU.,XRT,0
+1,EE.UU.,ITB,0
+1,EE.UU.,XLI,0
+1,EE.UU.,IYT,0
+1,EE.UU.,ITA,0
+1,EE.UU.,XAR,0
+1,EE.UU.,PPA,0
+1,EE.UU.,JETS,0
+1,EE.UU.,PAVE,0
+1,EE.UU.,XLB,0
+2,Defensivos,XLV,0
+2,Defensivos,XLP,0
+2,Defensivos,XLU,0
+3,Europa y Japón,EZU,0
+3,Europa y Japón,EWG,0
+3,Europa y Japón,EWU,0
+3,Europa y Japón,EWI,0
+3,Europa y Japón,EWP,0
+3,Europa y Japón,EWL,0
+3,Europa y Japón,EWD,0
+3,Europa y Japón,EUFN,0
+3,Europa y Japón,EFA,0
+3,Europa y Japón,SCZ,0
+3,Europa y Japón,EWJ,0
+3,Europa y Japón,DXJ,0
+4,Emergentes,EEM,0
+4,Emergentes,INDA,0
+4,Emergentes,EWY,0
+4,Emergentes,ILF,0
+4,Emergentes,EWZ,0
+4,Emergentes,EWW,0
+4,Emergentes,ECH,0
+4,Emergentes,ARGT,0
+4,Emergentes,EZA,0
+4,Emergentes,EIDO,0
+4,Emergentes,VNM,0
+4,Emergentes,EPOL,0
+4,Emergentes,KSA,0
+5,China,FXI,0
+5,China,KWEB,0
+5,China,ASHR,0
+6,Metales,GLD,0
+6,Metales,SLV,0
+6,Metales,PPLT,0
+6,Metales,PALL,0
+6,Metales,GDX,0
+6,Metales,SIL,0
+6,Metales,CPER,0
+6,Metales,COPX,0
+6,Metales,XME,0
+6,Metales,PICK,0
+6,Metales,LIT,0
+6,Metales,REMX,0
+7,Energía,XLE,0
+7,Energía,XOP,0
+7,Energía,OIH,0
+7,Energía,AMLP,0
+7,Energía,USO,0
+7,Energía,UNG,0
+7,Energía,URA,0
+7,Energía,URNM,0
+8,Cripto,BTC-USD,0
+8,Cripto,ETH-USD,0
+8,Cripto,SOL-USD,0
+8,Cripto,XRP-USD,0
+8,Cripto,BNB-USD,0
+8,Cripto,ADA-USD,0
+8,Cripto,DOGE-USD,0
+8,Cripto,TRX-USD,0
+8,Cripto,AVAX-USD,0
+8,Cripto,LINK-USD,0
+8,Cripto,LTC-USD,0
+8,Cripto,BCH-USD,0
+8,Cripto,DOT-USD,0
+8,Cripto,XLM-USD,0
+9,Divisas,EURUSD=X,0
+9,Divisas,GBPUSD=X,0
+9,Divisas,AUDUSD=X,0
+9,Divisas,NZDUSD=X,0
+9,Divisas,JPY=X,1
+9,Divisas,CHF=X,1
+9,Divisas,CAD=X,1
+9,Divisas,CNY=X,1
+9,Divisas,INR=X,1
+9,Divisas,MXN=X,1
+9,Divisas,BRL=X,1
+9,Divisas,ZAR=X,1
+9,Divisas,SEK=X,1
+9,Divisas,NOK=X,1
+10,Tipos,IEF,0
+10,Tipos,TLT,0
+10,Tipos,TIP,0
+10,Tipos,VTIP,0
+10,Tipos,BWX,0
+10,Tipos,LQD,0
+10,Tipos,VCSH,0
+11,Crédito,HYG,0
+11,Crédito,ANGL,0
+11,Crédito,EMB,0
+11,Crédito,BKLN,0
+11,Crédito,SRLN,0
+11,Crédito,PFF,0
