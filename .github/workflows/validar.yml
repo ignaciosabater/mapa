@@ -1,0 +1,25 @@
+name: Validar mapa
+
+on:
+  workflow_dispatch:          # solo a mano: botón "Run workflow"
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python pruebas_validar.py     # si fallan, no hay resultado
+      - run: python validar_mapa.py > /dev/null
+      - uses: actions/upload-artifact@v7
+        with:
+          name: validacion
+          path: salida
