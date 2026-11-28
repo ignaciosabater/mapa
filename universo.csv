@@ -1,0 +1,256 @@
+categoria,ticker,tipo,invertir
+Tecnología,QQQ,volumen,0
+Tecnología,XLK,volumen,0
+Tecnología,SMH,volumen,0
+Tecnología,XLC,volumen,0
+Tecnología,VGT,volumen,0
+Tecnología,SOXX,volumen,0
+Tecnología,XSD,volumen,0
+Tecnología,IGV,volumen,0
+Tecnología,SKYY,volumen,0
+Tecnología,CIBR,volumen,0
+Tecnología,HACK,volumen,0
+Tecnología,FDN,volumen,0
+Tecnología,VOX,volumen,0
+Tecnología,AIQ,volumen,0
+Tecnología,BOTZ,volumen,0
+Tecnología,ROBO,volumen,0
+EE.UU. amplio,SPY,volumen,0
+EE.UU. amplio,IVV,volumen,0
+EE.UU. amplio,VOO,volumen,0
+EE.UU. amplio,VTI,volumen,0
+EE.UU. amplio,RSP,volumen,0
+EE.UU. amplio,DIA,volumen,0
+EE.UU. amplio,IWM,volumen,0
+EE.UU. amplio,IJR,volumen,0
+EE.UU. amplio,IJH,volumen,0
+EE.UU. amplio,MDY,volumen,0
+EE.UU. amplio,IWD,volumen,0
+EE.UU. amplio,IWF,volumen,0
+EE.UU. amplio,VTV,volumen,0
+EE.UU. amplio,VUG,volumen,0
+EE.UU. amplio,MTUM,volumen,0
+EE.UU. amplio,QUAL,volumen,0
+EE.UU. amplio,XLF,volumen,0
+EE.UU. amplio,KBE,volumen,0
+EE.UU. amplio,KRE,volumen,0
+EE.UU. amplio,KIE,volumen,0
+EE.UU. amplio,IAI,volumen,0
+EE.UU. amplio,XLY,volumen,0
+EE.UU. amplio,XRT,volumen,0
+EE.UU. amplio,XHB,volumen,0
+EE.UU. amplio,ITB,volumen,0
+Europa y Japón,VGK,volumen,0
+Europa y Japón,IEV,volumen,0
+Europa y Japón,EZU,volumen,0
+Europa y Japón,FEZ,volumen,0
+Europa y Japón,EWG,volumen,0
+Europa y Japón,EWQ,volumen,0
+Europa y Japón,EWU,volumen,0
+Europa y Japón,EWI,volumen,0
+Europa y Japón,EWP,volumen,0
+Europa y Japón,EWL,volumen,0
+Europa y Japón,EWN,volumen,0
+Europa y Japón,EWD,volumen,0
+Europa y Japón,EDEN,volumen,0
+Europa y Japón,NORW,volumen,0
+Europa y Japón,EUFN,volumen,0
+Europa y Japón,EFA,volumen,0
+Europa y Japón,VEA,volumen,0
+Europa y Japón,SCZ,volumen,0
+Europa y Japón,EWJ,volumen,0
+Europa y Japón,DXJ,volumen,0
+Europa y Japón,HEDJ,volumen,0
+Emergentes,EEM,volumen,0
+Emergentes,VWO,volumen,0
+Emergentes,IEMG,volumen,0
+Emergentes,MCHI,volumen,0
+Emergentes,FXI,volumen,0
+Emergentes,KWEB,volumen,0
+Emergentes,ASHR,volumen,0
+Emergentes,INDA,volumen,0
+Emergentes,EPI,volumen,0
+Emergentes,SMIN,volumen,0
+Emergentes,EWT,volumen,0
+Emergentes,EWY,volumen,0
+Emergentes,ILF,volumen,0
+Emergentes,EWZ,volumen,0
+Emergentes,EWW,volumen,0
+Emergentes,ECH,volumen,0
+Emergentes,EPU,volumen,0
+Emergentes,ARGT,volumen,0
+Emergentes,EZA,volumen,0
+Emergentes,TUR,volumen,0
+Emergentes,THD,volumen,0
+Emergentes,EIDO,volumen,0
+Emergentes,EPHE,volumen,0
+Emergentes,EWM,volumen,0
+Emergentes,VNM,volumen,0
+Emergentes,EPOL,volumen,0
+Emergentes,GREK,volumen,0
+Emergentes,KSA,volumen,0
+Emergentes,QAT,volumen,0
+Emergentes,UAE,volumen,0
+Industria y materiales,XLI,volumen,0
+Industria y materiales,VIS,volumen,0
+Industria y materiales,IYT,volumen,0
+Industria y materiales,ITA,volumen,0
+Industria y materiales,XAR,volumen,0
+Industria y materiales,PPA,volumen,0
+Industria y materiales,JETS,volumen,0
+Industria y materiales,PAVE,volumen,0
+Industria y materiales,XLB,volumen,0
+Industria y materiales,VAW,volumen,0
+Industria y materiales,CPER,volumen,0
+Industria y materiales,COPX,volumen,0
+Industria y materiales,XME,volumen,0
+Industria y materiales,PICK,volumen,0
+Industria y materiales,SLX,volumen,0
+Industria y materiales,LIT,volumen,0
+Industria y materiales,REMX,volumen,0
+Industria y materiales,WOOD,volumen,0
+Energía,XLE,volumen,0
+Energía,VDE,volumen,0
+Energía,XOP,volumen,0
+Energía,OIH,volumen,0
+Energía,AMLP,volumen,0
+Energía,USO,volumen,0
+Energía,BNO,volumen,0
+Energía,UGA,volumen,0
+Energía,UNG,volumen,0
+Energía,URA,volumen,0
+Energía,URNM,volumen,0
+Energía,ICLN,volumen,0
+Energía,TAN,volumen,0
+Energía,FAN,volumen,0
+Metales preciosos,GLD,volumen,0
+Metales preciosos,IAU,volumen,0
+Metales preciosos,SLV,volumen,0
+Metales preciosos,SIVR,volumen,0
+Metales preciosos,PPLT,volumen,0
+Metales preciosos,PALL,volumen,0
+Metales preciosos,GDX,volumen,0
+Metales preciosos,GDXJ,volumen,0
+Metales preciosos,SIL,volumen,0
+Divisas y efectivo,FXE,volumen,0
+Divisas y efectivo,FXY,volumen,0
+Divisas y efectivo,FXF,volumen,0
+Divisas y efectivo,FXB,volumen,0
+Divisas y efectivo,FXA,volumen,0
+Divisas y efectivo,FXC,volumen,0
+Divisas y efectivo,CEW,volumen,0
+Divisas y efectivo,BIL,volumen,0
+Divisas y efectivo,SGOV,volumen,0
+Divisas y efectivo,SHV,volumen,0
+Divisas y efectivo,USFR,volumen,0
+Divisas y efectivo,SHY,volumen,0
+Defensivos y tipos,XLV,volumen,0
+Defensivos y tipos,VHT,volumen,0
+Defensivos y tipos,IHI,volumen,0
+Defensivos y tipos,IBB,volumen,0
+Defensivos y tipos,XBI,volumen,0
+Defensivos y tipos,XLP,volumen,0
+Defensivos y tipos,VDC,volumen,0
+Defensivos y tipos,XLU,volumen,0
+Defensivos y tipos,VPU,volumen,0
+Defensivos y tipos,XLRE,volumen,0
+Defensivos y tipos,VNQ,volumen,0
+Defensivos y tipos,IYR,volumen,0
+Defensivos y tipos,SCHH,volumen,0
+Defensivos y tipos,REM,volumen,0
+Deuda pública,IEI,volumen,0
+Deuda pública,IEF,volumen,0
+Deuda pública,VGIT,volumen,0
+Deuda pública,GOVT,volumen,0
+Deuda pública,TLH,volumen,0
+Deuda pública,TLT,volumen,0
+Deuda pública,VGLT,volumen,0
+Deuda pública,EDV,volumen,0
+Deuda pública,ZROZ,volumen,0
+Deuda pública,TIP,volumen,0
+Deuda pública,SCHP,volumen,0
+Deuda pública,VTIP,volumen,0
+Deuda pública,BWX,volumen,0
+Deuda pública,IGOV,volumen,0
+Crédito,LQD,volumen,0
+Crédito,VCIT,volumen,0
+Crédito,VCSH,volumen,0
+Crédito,IGIB,volumen,0
+Crédito,HYG,volumen,0
+Crédito,JNK,volumen,0
+Crédito,USHY,volumen,0
+Crédito,SHYG,volumen,0
+Crédito,ANGL,volumen,0
+Crédito,EMB,volumen,0
+Crédito,VWOB,volumen,0
+Crédito,PCY,volumen,0
+Crédito,EMLC,volumen,0
+Crédito,BKLN,volumen,0
+Crédito,SRLN,volumen,0
+Crédito,PFF,volumen,0
+Crédito,CWB,volumen,0
+Cripto,BTC-USD,volumen,0
+Cripto,ETH-USD,volumen,0
+Cripto,SOL-USD,volumen,0
+Cripto,XRP-USD,volumen,0
+Cripto,BNB-USD,volumen,0
+Cripto,ADA-USD,volumen,0
+Cripto,DOGE-USD,volumen,0
+Cripto,TRX-USD,volumen,0
+Cripto,AVAX-USD,volumen,0
+Cripto,LINK-USD,volumen,0
+Cripto,LTC-USD,volumen,0
+Cripto,BCH-USD,volumen,0
+Cripto,DOT-USD,volumen,0
+Cripto,XLM-USD,volumen,0
+Cripto,IBIT,volumen,0
+Cripto,ETHA,volumen,0
+OBS,DBC,volumen,0
+OBS,PDBC,volumen,0
+OBS,GSG,volumen,0
+OBS,DBA,volumen,0
+OBS,CORN,volumen,0
+OBS,WEAT,volumen,0
+OBS,SOYB,volumen,0
+OBS,CANE,volumen,0
+OBS,AGG,volumen,0
+OBS,BND,volumen,0
+OBS,BNDX,volumen,0
+OBS,MBB,volumen,0
+OBS,MUB,volumen,0
+OBS,BIZD,volumen,0
+OBS,ACWI,volumen,0
+OBS,VT,volumen,0
+OBS,EWC,volumen,0
+OBS,EWA,volumen,0
+OBS,EWH,volumen,0
+OBS,EWS,volumen,0
+OBS,ARKK,volumen,0
+Europa y Japón,^STOXX50E,precio,0
+Europa y Japón,^GDAXI,precio,0
+Europa y Japón,^FCHI,precio,0
+Europa y Japón,^IBEX,precio,0
+Europa y Japón,FTSEMIB.MI,precio,0
+Europa y Japón,^FTSE,precio,0
+Europa y Japón,^N225,precio,0
+Emergentes,^HSI,precio,0
+Emergentes,000300.SS,precio,0
+Emergentes,^NSEI,precio,0
+Emergentes,^KS11,precio,0
+Emergentes,^TWII,precio,0
+Emergentes,^BVSP,precio,0
+Emergentes,^MXX,precio,0
+Divisas y efectivo,EURUSD=X,precio,0
+Divisas y efectivo,GBPUSD=X,precio,0
+Divisas y efectivo,AUDUSD=X,precio,0
+Divisas y efectivo,NZDUSD=X,precio,0
+Divisas y efectivo,JPY=X,precio,1
+Divisas y efectivo,CHF=X,precio,1
+Divisas y efectivo,CAD=X,precio,1
+Divisas y efectivo,CNY=X,precio,1
+Divisas y efectivo,INR=X,precio,1
+Divisas y efectivo,MXN=X,precio,1
+Divisas y efectivo,BRL=X,precio,1
+Divisas y efectivo,ZAR=X,precio,1
+Divisas y efectivo,SEK=X,precio,1
+Divisas y efectivo,NOK=X,precio,1
